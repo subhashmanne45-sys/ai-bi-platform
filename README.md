@@ -178,7 +178,7 @@ ollama pull qwen2.5-coder
 
 ### 5. Set up PostgreSQL
 ```sql
-CREATE USER bi_user WITH PASSWORD 'admin123';
+CREATE USER bi_user WITH PASSWORD 'your_local_password';
 CREATE DATABASE bi_platform OWNER bi_user;
 GRANT ALL PRIVILEGES ON DATABASE bi_platform TO bi_user;
 ```
@@ -186,7 +186,7 @@ GRANT ALL PRIVILEGES ON DATABASE bi_platform TO bi_user;
 ### 6. Configure environment
 ```bash
 cp .env.example .env
-# Edit .env and set DB_PASSWORD=admin123
+# Edit .env and set DB_PASSWORD to your local PostgreSQL password
 ```
 
 ### 7. Generate data + load to database
